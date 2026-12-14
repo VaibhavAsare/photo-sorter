@@ -1,0 +1,28 @@
+# Photo libraries, previews, and run output stay on this machine.
+dashboard/data/
+dashboard/demo/
+dashboard/peek/
+work/
+
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model weights and local caches
+*.gguf
+*.safetensors
+*.onnx
+models/
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+.claude/
